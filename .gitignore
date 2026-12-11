@@ -61,3 +61,5 @@ node_modules
 **/.turbo/*
 .yarn
 .turbo
+
+*_priv.*
